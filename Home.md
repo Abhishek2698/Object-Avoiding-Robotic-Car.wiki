@@ -16,7 +16,9 @@ our project those application is not compactable so we are using
 ultrasonic sensor.
 Key words – Arduino UNO, motor shield L293d, ultrasonic
 sensor HC-SR04, DC Motor, servo motor
-I. INTRODUCTION
+
+
+# I. INTRODUCTION
 Obstacle avoidance Robot is designed in order to navigate
 the robot in unknown environment by avoiding collisions.
 Obstacle avoiding robot senses obstacles in the path, avoid it
@@ -65,7 +67,8 @@ PIR motion sensor needs a long calibration time and is
 sensitive to thermal radiation. Besides that, PIR sensor is
 insensitive to very slow motions or to objects in standing
 mode [2].
-II. LITERATURE SURVEY
+
+## II. LITERATURE SURVEY
 “line follower and obstacle avoidance bot using arduino”
 has been designed and developed by Aamir attar, Aadilansari,
 Abhishekdesai, Shahid khan, Dipashrisonawale to create an
@@ -91,6 +94,7 @@ such robot is very flexible and various methods can be
 adapted for another implementation. It shows that PIR
 sensors are more sensitive compared to IR sensors while
 detecting human being [2].
+
 “Obstacle Avoidance Robotic Vehicle Using Ultrasonic
 Sensor, Android and Bluetooth for Obstacle Detection” has
 been designed and developed by Vaghela et.al has mentioned
@@ -107,6 +111,7 @@ wireless gesture controlling a ubiquitous phenomenon, it
 needs to acquire more focus in relevant areas of applications
 like home appliances, wheelchairs, artificial nurses, table top
 screens etc. in a collaborative manner [3].
+
 “Obstacle Avoidance Robot” has been designed and
 developed by Paul Kinsky,Quan Zhou mentioned that robot
 with a few mechanical components to add two more
@@ -119,7 +124,8 @@ calibration of the computer vision.Users establish the serial
 communication method between the upper laptop and the
 lower development board with USB port. The laptop will
 send out a signal of the motor condition to the development
-board [4]. “obstacle avoidance car” has been designed and
+board [4].
+ “obstacle avoidance car” has been designed and
 developed by FaizaTabassum, et.al has mentioned that
 Obstacle Avoidance Car successfully detects and avoids
 obstacles. Simple algorithms used to steer and reducing the
@@ -137,4 +143,4 @@ high frequency signal. If they detect any object, then they
 reflect back echo signal which is taken as input to the sensor
 through Echo pin .Firstly user initialize Trigger and Echo pin
 as low and push the robot in forward direction. When
-obstacle is detected Echo pin will give input as high to
+obstacle is detected Echo pin will give input as high to microcontroller
