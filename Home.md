@@ -1,4 +1,5 @@
 ![Project Image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcreate.arduino.cc%2Fprojecthub%2Ftanujdeeptds%2Farduino-obstacle-avoiding-car-using-servo-and-l298n-driver-c9a96d&psig=AOvVaw0OXdeQTTh_IR6ULX4ymhbI&ust=1640806949089000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKirr7Ggh_UCFQAAAAAdAAAAABAD)
+
 Abstract—The project is design to build an obstacle
 avoidance robotic vehicle using ultrasonic sensors for its
 movement. A microcontroller (ATmega328) is used to achieve
